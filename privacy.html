@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ee">
+  <meta name="description" content="Privacy policy for the EZ Expense Android app, including notification capture, classification, Google Drive backup, and donations.">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Privacy Policy — EZ Expense</title>
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="EZ Expense home"><img src="assets/icon.png" alt=""><span>EZ Expense</span></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="navigation" class="navigation"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="privacy.html">Privacy</a><a class="nav-download" href="index.html#download">Get the app <span aria-hidden="true">↗</span></a></nav>
+  </header>
+
+  <main class="policy section-wrap">
+    <p class="eyebrow">EZ Expense</p>
+    <h1>Privacy Policy</h1>
+    <p class="policy-meta">Last updated: December 19, 2026</p>
+    <p>This policy explains how the EZ Expense Android app handles information. EZ Expense is an expense tracker. It stores your records on your device, and it uses a few outside services only when a feature needs them.</p>
+
+    <h2>Who is responsible</h2>
+    <p>EZ Expense is published on Google Play by the developer named on the store listing. For privacy questions, use the contact email shown on that Google Play listing.</p>
+
+    <h2>Information stored on your device</h2>
+    <p>Transactions, banks, categories, notes, and app settings are saved in a local database on your phone. EZ Expense does not require an account. This local data stays on the device unless you export it, back it up, or use a feature that sends selected details to a service described below.</p>
+
+    <h2>Notification access</h2>
+    <p>If you turn on notification capture, Android asks you to allow notification access. EZ Expense uses that access only for the bank, payment, or messaging apps you add in Settings. For a messaging app, you can also limit capture to one sender number.</p>
+    <p>When a selected app posts an alert, EZ Expense reads the notification title and text so it can record the amount, merchant, date, and related details. Notifications from apps you have not selected are ignored and are not saved. You can turn capture off for a bank, or revoke notification access in Android settings, at any time.</p>
+
+    <h2>Classification</h2>
+    <p>To categorize a captured alert, EZ Expense sends the alert text, plus your current category names, to a classification service. That request goes through a Supabase function and an AI model. The purpose is to identify the transaction and suggest a category. Merchant names from a CSV import can also be sent for the same categorization.</p>
+    <p>EZ Expense does not send your full transaction history for classification. The classification service receives the text needed to categorize the current alert or merchant list.</p>
+
+    <h2>Google Drive backup</h2>
+    <p>Google Drive backup is optional. If you use it, EZ Expense asks you to sign in with Google and grant permission to create and open the backup files the app itself saves. The app uses the Google Drive <code>drive.file</code> permission. It does not request access to every file in your Drive.</p>
+    <p>A Drive backup is a copy of the EZ Expense database, saved in a folder named EZ Expense Backups, or in another location created by the app. Restore can download those backup files. Google’s handling of your Google account and Drive files is covered by Google’s privacy policy.</p>
+
+    <h2>Files you export or import</h2>
+    <p>Excel reports, CSV exports, and local backups are written to storage you choose, such as the Downloads folder. If you import a CSV or restore a backup, EZ Expense reads the file you select. Those files stay where you saved them unless you share or delete them.</p>
+
+    <h2>Donations</h2>
+    <p>Optional tips are processed by Google Play Billing. EZ Expense does not receive your full payment card number. Google processes the purchase under Google Play’s terms and privacy policy.</p>
+
+    <h2>What EZ Expense does not do</h2>
+    <ul>
+      <li>It does not sell your personal information.</li>
+      <li>It does not use your data for advertising.</li>
+      <li>It does not read notifications from apps you have not selected for capture.</li>
+      <li>It does not require a Google account unless you choose Google Drive backup.</li>
+    </ul>
+
+    <h2>Service providers</h2>
+    <p>EZ Expense uses these providers to run the features above:</p>
+    <ul>
+      <li>Supabase, to run the classification and CSV helper functions</li>
+      <li>An AI classification model, to categorize alert text and merchant names</li>
+      <li>Google Sign-In and Google Drive, if you use Drive backup</li>
+      <li>Google Play, to distribute the app and process donations</li>
+    </ul>
+    <p>Those providers process information under their own privacy policies.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Local records stay on your device until you delete them, reset the app data, or uninstall EZ Expense. A backup remains in Downloads or Google Drive until you delete that file. Classification requests are processed to return a category. EZ Expense does not keep a separate online copy of your expense database.</p>
+
+    <h2>Children</h2>
+    <p>EZ Expense is not directed to children under 13, and it is not intended to collect personal information from children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy can be sent to the developer email on the <a href="https://play.google.com/store/apps/details?id=com.ezexpense.app">EZ Expense Google Play listing</a>.</p>
+    <p><a class="text-cta" href="index.html">Back to the EZ Expense site <span>↗</span></a></p>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="index.html"><img src="assets/icon.png" alt=""><span>EZ Expense</span></a><p>Expense tracking for Android.</p><a href="privacy.html">Privacy Policy</a><a href="https://play.google.com/store/apps/details?id=com.ezexpense.app">Google Play ↗</a><small>© <span id="year"></span> EZ Expense</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
