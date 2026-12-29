@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f4ee">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="description" content="EZ Expense is a free expense tracker for Android and iPhone in Canada and the US. Keep records on your phone, review them offline, and back up when you want a spare copy.">
+  <meta name="description" content="EZ Expense is an expense tracker for Android and iPhone in Canada and the US. Manual entry, backup, and restore are free. SMS capture and bank CSV classification are Premium, with a 7-day free trial when you choose monthly $1.99 CAD or yearly $19.99 CAD.">
   <link rel="canonical" href="https://ezexpense.ca/">
   <link rel="sitemap" type="application/xml" href="https://ezexpense.ca/sitemap.xml">
   <meta property="og:site_name" content="EZ Expense">
   <meta property="og:locale" content="en_CA">
   <meta property="og:title" content="EZ Expense — expense tracker for Android and iPhone">
-  <meta property="og:description" content="Free expense tracker that keeps records on your phone, lets you review them offline, and offers backup when you want a spare copy.">
+  <meta property="og:description" content="Expense tracker that keeps records on your phone. Manual entry and backup are free. SMS capture and bank CSV classification are Premium.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ezexpense.ca/">
   <meta property="og:image" content="https://ezexpense.ca/assets/og.jpg">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="EZ Expense expense tracker with a phone showing monthly income, expenses, and transactions">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="EZ Expense — expense tracker for Android and iPhone">
-  <meta name="twitter:description" content="Free expense tracker that keeps records on your phone, lets you review them offline, and offers backup when you want a spare copy.">
+  <meta name="twitter:description" content="Expense tracker that keeps records on your phone. Manual entry and backup are free. SMS capture and bank CSV classification are Premium.">
   <meta name="twitter:image" content="https://ezexpense.ca/assets/og.jpg">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/icon.png">
@@ -65,21 +65,43 @@
         "installUrl": "https://play.google.com/store/apps/details?id=com.ezexpense.app",
         "image": "https://ezexpense.ca/assets/icon.png",
         "screenshot": "https://ezexpense.ca/assets/shots/home.jpg",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "CAD",
-          "availability": "https://schema.org/InStock"
-        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free features",
+            "price": "0",
+            "priceCurrency": "CAD",
+            "availability": "https://schema.org/InStock",
+            "description": "Manual entry, reports, backup, restore, and importing a CSV exported from EZ Expense."
+          },
+          {
+            "@type": "Offer",
+            "name": "Premium Monthly",
+            "price": "1.99",
+            "priceCurrency": "CAD",
+            "availability": "https://schema.org/InStock",
+            "description": "7-day free trial when you choose this plan, then $1.99 CAD per month."
+          },
+          {
+            "@type": "Offer",
+            "name": "Premium Yearly",
+            "price": "19.99",
+            "priceCurrency": "CAD",
+            "availability": "https://schema.org/InStock",
+            "description": "7-day free trial when you choose this plan, then $19.99 CAD per year."
+          }
+        ],
         "featureList": [
-          "Capture selected bank and payment alerts",
           "Manual expense and income entry",
           "Local on-device records",
           "Offline review of saved records",
           "Local backup, plus Google Drive backup on Android",
-          "CSV import and Excel or CSV export"
+          "Import a CSV exported from EZ Expense",
+          "Excel or CSV export",
+          "Premium SMS and notification capture on Android",
+          "Premium bank CSV import and classification"
         ],
-        "description": "Free expense tracker for Android and iPhone in Canada and the US. Records stay in a local database on the phone, saved records can be reviewed offline, and backups can be saved locally. Android also supports Google Drive backup.",
+        "description": "Expense tracker for Android and iPhone in Canada and the US. Manual entry, backup, restore, and importing a CSV exported from EZ Expense are free. SMS capture on Android and bank CSV classification are Premium. Choosing monthly or yearly Premium starts a 7-day free trial, then $1.99 CAD per month or $19.99 CAD per year.",
         "publisher": { "@id": "https://ezexpense.ca/#organization" }
       },
       {
@@ -91,7 +113,15 @@
             "name": "What is EZ Expense?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "EZ Expense is a free expense tracker for Android and iPhone in Canada and the US. On Android it can turn selected bank and payment alerts into an organized record of expenses and income. Both apps also support manual entry."
+              "text": "EZ Expense is an expense tracker for Android and iPhone in Canada and the US. Manual entry, reports, backup, restore, and importing a CSV exported from EZ Expense are free. SMS capture on Android and bank CSV classification are Premium. Those features stay locked until you choose monthly or yearly Premium, which starts a 7-day free trial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Premium include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Premium unlocks unlimited SMS and notification capture on Android, plus unlimited bank CSV import and classification. Choose monthly $1.99 CAD or yearly $19.99 CAD to start a 7-day free trial. The trial starts only after you choose a plan. After the trial, that subscription renews at the selected price. If you have already used the trial, Premium starts at the selected price. Backup and restore stay free."
             }
           },
           {
@@ -99,7 +129,7 @@
             "name": "Does EZ Expense connect to my bank account?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. EZ Expense does not log in to your bank. On Android you choose which bank or payment apps it can read alerts from. On iPhone you add transactions yourself or import a CSV. You can also add transactions yourself on Android."
+              "text": "No. EZ Expense does not log in to your bank. On Android, Premium can read alerts from bank or payment apps you choose. On iPhone you add transactions yourself or import a CSV. You can also add transactions yourself on Android."
             }
           },
           {
@@ -128,10 +158,18 @@
           },
           {
             "@type": "Question",
+            "name": "How do I restore or cancel Premium?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you already subscribed with the same Google Play or App Store account, open Premium in the app and tap Restore purchases. That reconnects the existing subscription and does not start a new trial or a new charge. To cancel, use Google Play subscriptions on Android or App Store account settings on iPhone. Canceling stops the next renewal. Premium stays available until the current trial or paid period ends."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Is EZ Expense available for iPhone?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The iPhone app is coming to the App Store. Until that listing is live, download EZ Expense on Android from Google Play. The iPhone app keeps expenses and income on your device, and it supports manual entry, CSV import, reports, and local backup. iPhone cannot read alerts from other apps, so notification capture is available on Android only."
+              "text": "The iPhone app is coming to the App Store. Until that listing is live, download EZ Expense on Android from Google Play. The iPhone app keeps expenses and income on your device, and it supports manual entry, CSV import, reports, and local backup. Bank CSV classification is Premium. iPhone cannot read alerts from other apps, so notification capture is available on Android only."
             }
           }
         ]
@@ -152,7 +190,7 @@
       <div class="hero-copy">
         <div class="overline"><span class="live-dot"></span> Expense tracking for Android and iPhone in Canada and the US</div>
         <h1>Expense tracker<br><em>with local records.</em></h1>
-        <p class="hero-lede">EZ Expense is a free app that keeps an organized record of expenses and income. On Android it can turn the bank and payment alerts you choose into that record. On iPhone you add transactions yourself or import a CSV. Those records stay in a local database on your phone, so you can review them offline and back them up when you want a spare copy.</p>
+        <p class="hero-lede">EZ Expense keeps an organized record of expenses and income. Manual entry, reports, backup, restore, and importing a CSV exported from EZ Expense are free. On Android, saving transactions from selected bank alerts is Premium. Bank CSV import that classifies merchants is also Premium. Choose monthly $1.99 CAD or yearly $19.99 CAD to start a 7-day free trial. The trial starts only after you choose a plan. Records stay in a local database on your phone, so you can review them offline and back them up when you want a spare copy.</p>
         <div class="hero-buttons"><a class="button button-dark" href="https://play.google.com/store/apps/details?id=com.ezexpense.app">Get it on Google Play <span aria-hidden="true">↗</span></a><button class="button button-disabled" type="button" disabled aria-disabled="true" title="The App Store listing is not live yet">Get it on the App Store</button><a class="plain-link" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
         <div class="platform-note"><span aria-hidden="true">◉</span> Android on Google Play · iPhone App Store listing coming soon</div>
         <div class="hero-stats"><div><strong>Capture</strong><span>selected alerts</span></div><div><strong>Keep locally</strong><span>on-device records</span></div><div><strong>Review offline</strong><span>then back up</span></div></div>
@@ -168,10 +206,10 @@
     <section class="ticker" aria-label="App capabilities"><div><span>EXPENSES</span><b>✳</b><span>INCOME</span><b>✳</b><span>LOCAL RECORDS</span><b>✳</b><span>OFFLINE REVIEW</span><b>✳</b><span>BACKUP</span><b>✳</b><span>REPORTS</span><b>✳</b><span>CSV IMPORT</span><b>✳</b><span>EXPORTS</span></div></section>
 
     <section class="how section-wrap" id="how">
-      <div class="section-heading"><div><p class="eyebrow">Less busywork, more clarity</p><h2>From entry to<br><em>“I’ve got this.”</em></h2></div><p>Add transactions yourself, import a CSV, or on Android choose the apps you want to track. You stay in control of what gets recorded and confirmed.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Less busywork, more clarity</p><h2>From entry to<br><em>“I’ve got this.”</em></h2></div><p>Add transactions yourself, import a CSV exported from EZ Expense, or on Android choose Premium alert capture. You stay in control of what gets recorded and confirmed.</p></div>
       <div class="steps-grid">
-        <article class="step-card"><div class="step-number">01</div><div class="step-symbol">⌁</div><h3>Add your records</h3><p>Enter a transaction yourself, or import a bank CSV. On Android you can also add a bank or payment app and allow notification access.</p><span class="step-caption">SET UP ONCE</span></article>
-        <article class="step-card"><div class="step-number">02</div><div class="step-symbol">↗</div><h3>Keep them current</h3><p>Add a transaction any time, with a title, amount, date, bank, and note. On Android, selected alerts can become expenses or income.</p><span class="step-caption">MANUAL, CSV, OR ALERTS</span></article>
+        <article class="step-card"><div class="step-number">01</div><div class="step-symbol">⌁</div><h3>Add your records</h3><p>Enter a transaction yourself, or import a CSV exported from EZ Expense. Bank CSV classification is Premium. On Android you can also add a bank or payment app for Premium alert capture.</p><span class="step-caption">SET UP ONCE</span></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-symbol">↗</div><h3>Keep them current</h3><p>Add a transaction any time, with a title, amount, date, bank, and note. On Android, selected alerts can become expenses or income with Premium.</p><span class="step-caption">MANUAL, CSV, OR ALERTS</span></article>
         <article class="step-card"><div class="step-number">03</div><div class="step-symbol">◎</div><h3>Review your picture</h3><p>Check uncategorized or unverified activity, search by tags, then explore categories and monthly totals in Reports.</p><span class="step-caption">YOU’RE IN CONTROL</span></article>
       </div>
     </section>
@@ -203,23 +241,25 @@
       <p class="records-note">EZ Expense keeps a personal copy of transactions you have already recorded. It is not a bank, it does not hold deposits, and it does not replace your bank’s own security or statements.</p>
     </section>
 
-    <section class="tools-band"><div class="section-wrap tools-inner"><div><p class="eyebrow">Built for real life</p><h2>Bring your records<br>with you.</h2><p>Import bank CSVs, save a copy of your data, and restore from a backup when needed.</p></div><div class="tools-cards"><article><div class="tool-icon">⇧</div><h3>Import</h3><p>Bring in debit or credit account CSV data.</p><span>CSV FILES</span></article><article><div class="tool-icon">◷</div><h3>Back up</h3><p>Save a local backup. Android can also use a Google Drive folder created by the app.</p><span>YOUR CHOICE</span></article><article><div class="tool-icon">⇩</div><h3>Export</h3><p>Keep reports as Excel or CSV files.</p><span>FILES</span></article></div></div></section>
+    <section class="tools-band"><div class="section-wrap tools-inner"><div><p class="eyebrow">Built for real life</p><h2>Bring your records<br>with you.</h2><p>Import a CSV exported from EZ Expense for free. Bank CSV classification is Premium. Save a copy of your data, and restore from a backup when needed.</p></div><div class="tools-cards"><article><div class="tool-icon">⇧</div><h3>Import</h3><p>Import a CSV exported from EZ Expense for free. Bank CSV classification is Premium.</p><span>CSV FILES</span></article><article><div class="tool-icon">◷</div><h3>Back up</h3><p>Save a local backup. Android can also use a Google Drive folder created by the app.</p><span>YOUR CHOICE</span></article><article><div class="tool-icon">⇩</div><h3>Export</h3><p>Keep reports as Excel or CSV files.</p><span>FILES</span></article></div></div></section>
 
-    <section class="privacy section-wrap" id="privacy"><div class="privacy-card"><div class="privacy-copy"><p class="eyebrow">Your records, your choice</p><h2>Keep the copy<br><em>on your phone.</em></h2><p>Records stay in a local database. On Android, notification capture is configured by you, and EZ Expense ignores notifications from apps you haven’t selected. A selected alert’s text, or merchant names from a CSV import, can be sent to the classification service to help categorize them. Google Drive backup on Android uses limited file access and only opens backup files the app creates.</p><a class="text-cta" href="privacy.html">Read the privacy policy <span>↗</span></a></div><div class="privacy-art"><div class="privacy-ring ring-a"></div><div class="privacy-ring ring-b"></div><div class="privacy-icon">⌑</div><div class="privacy-tag tag-a">On-device records</div><div class="privacy-tag tag-b">Your backup destination</div></div></div></section>
+    <section class="privacy section-wrap" id="privacy"><div class="privacy-card"><div class="privacy-copy"><p class="eyebrow">Your records, your choice</p><h2>Keep the copy<br><em>on your phone.</em></h2><p>Records stay in a local database. On Android, Premium notification capture is configured by you, and EZ Expense ignores notifications from apps you haven’t selected. A selected alert’s text, or merchant names from a CSV import, can be sent to the classification service to help categorize them. Google Drive backup on Android uses limited file access and only opens backup files the app creates.</p><a class="text-cta" href="privacy.html">Read the privacy policy <span>↗</span></a></div><div class="privacy-art"><div class="privacy-ring ring-a"></div><div class="privacy-ring ring-b"></div><div class="privacy-icon">⌑</div><div class="privacy-tag tag-a">On-device records</div><div class="privacy-tag tag-b">Your backup destination</div></div></div></section>
 
     <section class="faq section-wrap" id="faq">
       <div class="section-heading"><div><p class="eyebrow">Common questions</p><h2>Before you<br><em>download.</em></h2></div><p>Short answers about the Android and iPhone apps, local records, offline review, and what EZ Expense does not do.</p></div>
       <div class="faq-list">
-        <article class="faq-item"><h3>What is EZ Expense?</h3><p>EZ Expense is a free expense tracker for Android and iPhone in Canada and the US. On Android it can turn selected bank and payment alerts into an organized record of expenses and income. Both apps also support manual entry.</p></article>
-        <article class="faq-item"><h3>Does EZ Expense connect to my bank account?</h3><p>No. EZ Expense does not log in to your bank. On Android you choose which bank or payment apps it can read alerts from. On iPhone you add transactions yourself or import a CSV. You can also add transactions yourself on Android.</p></article>
+        <article class="faq-item"><h3>What is EZ Expense?</h3><p>EZ Expense is an expense tracker for Android and iPhone in Canada and the US. Manual entry, reports, backup, restore, and importing a CSV exported from EZ Expense are free. SMS capture on Android and bank CSV classification are Premium. Those features stay locked until you choose monthly or yearly Premium, which starts a 7-day free trial.</p></article>
+        <article class="faq-item"><h3>What does Premium include?</h3><p>Premium unlocks unlimited SMS and notification capture on Android, plus unlimited bank CSV import and classification. Choose monthly $1.99 CAD or yearly $19.99 CAD to start a 7-day free trial. The trial starts only after you choose a plan. After the trial, that subscription renews at the selected price. If you have already used the trial, Premium starts at the selected price. Backup and restore stay free.</p></article>
+        <article class="faq-item"><h3>How do I restore or cancel Premium?</h3><p>If you already subscribed with the same Google Play or App Store account, open Premium in the app and tap Restore purchases. That reconnects the existing subscription and does not start a new trial or a new charge. To cancel, use Google Play subscriptions on Android or App Store account settings on iPhone. Canceling stops the next renewal. Premium stays available until the current trial or paid period ends.</p></article>
+        <article class="faq-item"><h3>Does EZ Expense connect to my bank account?</h3><p>No. EZ Expense does not log in to your bank. On Android, Premium can read alerts from bank or payment apps you choose. On iPhone you add transactions yourself or import a CSV. You can also add transactions yourself on Android.</p></article>
         <article class="faq-item"><h3>Where are my expense records stored?</h3><p>Transactions, categories, banks, and notes are saved in a local database on your phone. EZ Expense does not require an account to keep that local record.</p></article>
         <article class="faq-item"><h3>Can I review my records offline?</h3><p>Yes. You can open EZ Expense and review expenses, income, and reports that are already saved on the phone without an internet connection. Categorizing a new alert or CSV merchant still needs a connection.</p></article>
         <article class="faq-item"><h3>Does EZ Expense replace official bank statements?</h3><p>No. EZ Expense keeps a personal copy of transactions you have already recorded. It is not a bank, it does not hold deposits, and it does not replace your bank’s own security or statements.</p></article>
-        <article class="faq-item"><h3>Is EZ Expense available for iPhone?</h3><p>The iPhone app is coming to the App Store. Until that listing is live, download EZ Expense on Android from Google Play. The iPhone app keeps expenses and income on your device, and it supports manual entry, CSV import, reports, and local backup. iPhone cannot read alerts from other apps, so notification capture is available on Android only.</p></article>
+        <article class="faq-item"><h3>Is EZ Expense available for iPhone?</h3><p>The iPhone app is coming to the App Store. Until that listing is live, download EZ Expense on Android from Google Play. The iPhone app keeps expenses and income on your device, and it supports manual entry, CSV import, reports, and local backup. Bank CSV classification is Premium. iPhone cannot read alerts from other apps, so notification capture is available on Android only.</p></article>
       </div>
     </section>
 
-    <section class="download section-wrap" id="download"><div class="download-panel"><div><p class="eyebrow">A clearer month starts here</p><h2>Download EZ Expense<br><em>and try it.</em></h2><p>Get the Android app from Google Play. The iPhone App Store listing is not live yet. When it is, the iPhone app will keep the same local records, with manual entry, CSV import, reports, and local backup.</p><div class="download-buttons"><a class="button button-light" href="https://play.google.com/store/apps/details?id=com.ezexpense.app">Get it on Google Play <span aria-hidden="true">↗</span></a><button class="button button-disabled" type="button" disabled aria-disabled="true" title="The App Store listing is not live yet">Get it on the App Store</button></div></div><div class="download-mark"><img src="assets/icon.png" alt="EZ Expense app icon" width="70" height="70"><span>EZ<br>Expense</span><i>✳</i></div></div></section>
+    <section class="download section-wrap" id="download"><div class="download-panel"><div><p class="eyebrow">A clearer month starts here</p><h2>Download EZ Expense<br><em>and try it.</em></h2><p>Get the Android app from Google Play. Manual entry, backup, and restore are free. Premium is $1.99 CAD per month or $19.99 CAD per year, with a 7-day free trial when you choose a plan. The iPhone App Store listing is not live yet. When it is, the iPhone app will keep the same local records, with manual entry, CSV import, reports, and local backup.</p><div class="download-buttons"><a class="button button-light" href="https://play.google.com/store/apps/details?id=com.ezexpense.app">Get it on Google Play <span aria-hidden="true">↗</span></a><button class="button button-disabled" type="button" disabled aria-disabled="true" title="The App Store listing is not live yet">Get it on the App Store</button></div></div><div class="download-mark"><img src="assets/icon.png" alt="EZ Expense app icon" width="70" height="70"><span>EZ<br>Expense</span><i>✳</i></div></div></section>
   </main>
 
   <footer class="footer section-wrap"><a class="brand" href="#top"><img src="assets/icon.png" alt="EZ Expense" width="27" height="27"><span>EZ Expense</span></a><p>Expense tracker with local records.</p><div class="footer-links"><a href="#faq">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="https://play.google.com/store/apps/details?id=com.ezexpense.app">Google Play ↗</a></div><small>© <span id="year"></span> EZ Expense</small></footer>
